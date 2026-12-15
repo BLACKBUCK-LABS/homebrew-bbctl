@@ -5,21 +5,21 @@
 class Bbctl < Formula
   desc "Gated EC2 access for Blackbuck — auditable, approval-driven, immutable logs"
   homepage "https://github.com/Blackbuck-LABS/bbctl"
-  version "1.5.0"
+  version "1.6.0"
   license "Proprietary"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://bbctl.blackbuck.com/download/bbctl/v1.5.0/bbctl_1.5.0_darwin_x86_64.tar.gz"
-      sha256 "16e045d3ea59bc0f164fe14ffd14c7b526a2ebdb34529e3cea4f460fedb7f4de"
+      url "https://bbctl.blackbuck.com/download/bbctl/v1.6.0/bbctl_1.6.0_darwin_x86_64.tar.gz"
+      sha256 "469eb3402ee006219e3d4b248ddd19485baad2daaa018bcf7771533a22a8d5a1"
 
       define_method(:install) do
         bin.install "bbctl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://bbctl.blackbuck.com/download/bbctl/v1.5.0/bbctl_1.5.0_darwin_arm64.tar.gz"
-      sha256 "8ceefdefa7da123d99583e59c08d68bc45b1830a3d1f3454b38445a471a2f86f"
+      url "https://bbctl.blackbuck.com/download/bbctl/v1.6.0/bbctl_1.6.0_darwin_arm64.tar.gz"
+      sha256 "217548dda8d6b9650825fbd4ab02c9c5e7a4cfc130bed65c2956f8407249f32a"
 
       define_method(:install) do
         bin.install "bbctl"
@@ -29,15 +29,15 @@ class Bbctl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://bbctl.blackbuck.com/download/bbctl/v1.5.0/bbctl_1.5.0_linux_x86_64.tar.gz"
-      sha256 "2704a2962d13dada72a0e926c763c38389ea623a2c78fa578dfd9728abab97d2"
+      url "https://bbctl.blackbuck.com/download/bbctl/v1.6.0/bbctl_1.6.0_linux_x86_64.tar.gz"
+      sha256 "38c04a2435d44703bad729d1e4409b2872fa5a8775d1d58a98a795d6f133f39b"
       define_method(:install) do
         bin.install "bbctl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://bbctl.blackbuck.com/download/bbctl/v1.5.0/bbctl_1.5.0_linux_arm64.tar.gz"
-      sha256 "fcc3334f773d00d7fa3c3c29f22e21ba09566e44c161bc7d28d0b08cc721ae1b"
+      url "https://bbctl.blackbuck.com/download/bbctl/v1.6.0/bbctl_1.6.0_linux_arm64.tar.gz"
+      sha256 "1ae18f87222f807ef1de02e8884678366846f41a85836a79203d9c520cfdff0a"
       define_method(:install) do
         bin.install "bbctl"
       end
